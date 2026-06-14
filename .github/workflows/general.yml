@@ -1,6 +1,12 @@
 name: embedded-qmp6988
 
-on: [push, pull_request]
+on:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
 
 env:
   CARGO_TERM_COLOR: always
